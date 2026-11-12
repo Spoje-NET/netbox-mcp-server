@@ -10,7 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def _manifest_names():
-    data = json.loads((ROOT / "debian" / "server.json").read_text())
+    data = json.loads((ROOT / "server.json").read_text())
+    # unified manifest: the variables live in packages[].environmentVariables
+    data["environmentVariables"] = [e for pkg in data["packages"] for e in pkg.get("environmentVariables", [])]
     return data, [e["name"] for e in data["environmentVariables"]]
 
 
