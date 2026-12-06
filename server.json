@@ -111,6 +111,12 @@
           "Read-only MCP (Model Context Protocol) server for NetBox. Provides tools to search and read DCIM, IPAM, circuits, virtualization, tenancy, VPN and wireless objects and their changelogs."
         ],
         "category": "developer",
+        "topics": [
+          "network-inventory",
+          "infrastructure-management",
+          "ipam",
+          "dcim"
+        ],
         "tools": [
           {
             "name": "netbox_get_objects",
